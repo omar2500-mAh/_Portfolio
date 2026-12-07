@@ -345,9 +345,9 @@ export const highlightSections = [
       imagePath(
         "ph-img-20.webp"
       ),
+      imagePath("for-the-light/testing.jpg"),
       imagePath("for-the-light/3D.png"),
       imagePath("for-the-light/Schematic_For-The-Light_.png"),
-      imagePath("for-the-light/testing.jpg"),
       
     ],
 
