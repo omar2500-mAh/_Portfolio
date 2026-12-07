@@ -82,12 +82,12 @@ export default function Awards() {
                 <div className="absolute inset-0 rounded-3xl bg-[linear-gradient(120deg,#d4af37,#0f172a,#facc15,#1e3a8a,#d4af37)] bg-[length:300%_300%] opacity-60 blur-[1px] animate-[gradientMove_6s_ease_infinite] group-hover:opacity-100" />
 
                 <div className="relative flex h-full flex-col overflow-hidden rounded-3xl border border-white/60 bg-white shadow-soft-light transition-all group-hover:shadow-soft">
-                  <div className="relative overflow-hidden bg-white pt-11">
+                  <div className="relative overflow-hidden">
                     <SmartImage
                       src={item.image}
                       alt={item.title}
                       className="aspect-[4/3] w-full"
-                      fit="contain"
+                      fit="cover"
                       placeholderLabel="Add certificate image"
                     />
 
