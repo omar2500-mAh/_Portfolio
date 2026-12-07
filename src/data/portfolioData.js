@@ -178,8 +178,12 @@ export const highlightSections = [
         "Battery Pack.jpg"
       ),
       imagePath("c1.png"),
+      imagePath("pcm-battery-pack-materials.png"),
+      imagePath("pcm-battery-pack-cell-arrangement.png"),
       
     ],
+
+    imageFit: "contain",
 
     buttonText:
       "Explore Research",
@@ -1371,6 +1375,17 @@ export const galleryItems = [
 /*  5. HONOURS / AWARDS / CERTIFICATES                                */
 /* ------------------------------------------------------------------ */
 export const awardsCertificates = [
+  {
+    id: "aw-iwc-gold-2026",
+    title: "Gold Medal — Innovation World Cup Bangladesh 2026",
+    organization: "Dreams of Bangladesh (DoB), in collaboration with MIICA Malaysia and UNIKOM Indonesia",
+    date: "29 November 2025",
+    category: "Certificate",
+    description: "Team For The Light earned the Gold Medal in the Technology Category at the Bangladesh National Round, placing among the Top 85 National Finalist Teams out of 407 participating teams and 1,500+ young innovators. Certificate of Acknowledgement: IWCBD-2026/ACK/008.",
+    image: imagePath("innovation-world-cup-2026-gold-medal.png"),
+    link: "",
+  },
+
   {
     id: "aw-1",
     title: "Python Programming Boot-Camp",
