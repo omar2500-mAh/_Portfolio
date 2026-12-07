@@ -1863,7 +1863,7 @@ export const education = [
     "Kushtia, Bangladesh",
 
   period:
-    "Ongoing",
+    "Mar 2022 — Aug 2026",
 
   logo:
     imagePath(
@@ -1886,7 +1886,7 @@ export const education = [
     "View Curriculum PDF",
 
   description:
-    "Undergraduate study in Electrical and Electronic Engineering with a concentration in Power Electronics. My selected career-relevant curriculum includes VLSI design, power electronics, microprocessors and microcontrollers, control systems, measurements and instrumentation, electrical materials, renewable energy, power systems, protection, laboratory work, thesis research, and industrial training. These areas support my work in Li-ion battery systems, BMS, EV energy storage, embedded electronics, power conversion, and simulation-based engineering.",
+    "Completed my B.Sc. in Electrical and Electronic Engineering with a CGPA of 3.49/4.00. My selected career-relevant curriculum includes VLSI design, power electronics, microprocessors and microcontrollers, control systems, measurements and instrumentation, electrical materials, renewable energy, power systems, protection, laboratory work, thesis research, and industrial training. These areas support my work in Li-ion battery systems, BMS, EV energy storage, embedded electronics, power conversion, and simulation-based engineering.",
 
   programStats: [
     {
@@ -2164,19 +2164,33 @@ export const education = [
 
 export const experience = [
   {
+    id: "exp-6",
+    role: "Lecturer",
+    organization: "Department of Electrical and Electronic Engineering, Hamdard University Bangladesh",
+    location: "Gazaria, Munshiganj, Bangladesh",
+    period: "Nov 2026 — Present",
+    logo: "",
+    logoAlt: "Hamdard University Bangladesh",
+    website: "https://www.hamdarduniversity.edu.bd/department/eee",
+    websiteLabel: "Visit University",
+    description: "Teach Electrical Power Transmission and Distribution, Energy Conversions I & II, Microprocessor and Embedded System, and Microprocessor and Embedded System Lab. Supervised a student thesis titled Smart Digital Permit to Work and Line Worker Safety System Using RFID and LoRa-Based Interlock.",
+    tags: ["Power Systems", "Energy Conversion", "Embedded Systems", "Teaching", "Thesis Supervision"],
+  },
+
+  {
     id: "exp-1",
 
     role:
       "Intern",
 
     organization:
-      "OMI Battery Innovation Center",
+      "OMI Battery Limited",
 
     location:
       "Bangladesh",
 
     period:
-      "Apr 2026 — Present",
+      "Apr 2026 — Jun 2026",
 
     logo:
       imagePath(
@@ -2184,7 +2198,7 @@ export const experience = [
       ),
 
     logoAlt:
-      "OMI Battery Innovation Center logo",
+      "OMI Battery Limited logo",
 
     website:
       "https://www.linkedin.com/company/omielectricpowertrain/",
@@ -2193,13 +2207,14 @@ export const experience = [
       "Visit OMI Battery",
 
     description:
-      "Part-time internship focused on LFP battery-pack applications. Configured and analyzed 4S, 16S, and 32S Battery Management System architectures, supported PCB schematic and layout design, including component placement and pack-monitoring connections, and assisted with battery-pack simulation, BMS performance analysis, system-behavior interpretation, and pack-level safety evaluation.",
+      "Part-time battery engineering internship involving CC-CV cycling, capacity and cycle-life testing, rate-capability studies, OCV characterization, HPPC and DCIR measurements using Neware battery test systems. Analyzed cycling datasets in Python to track capacity fade, resistance growth and coulombic efficiency.",
 
     tags: [
-      "BMS",
-      "LFP Battery Pack",
-      "PCB Design",
-      "Pack Safety",
+      "Battery Testing",
+      "HPPC / DCIR",
+      "Neware BTS",
+      "Python",
+      "Battery Degradation",
     ],
   },
 
@@ -2216,7 +2231,7 @@ export const experience = [
       "Kushtia, Bangladesh",
 
     period:
-      "Jan 2023 — Present",
+      "Jan 2023 — Jun 2026",
 
     /*
      * Use the university logo because
@@ -2238,7 +2253,7 @@ export const experience = [
       "Visit University",
 
     description:
-      "Supported Li-ion battery and materials research related to electrochemical behavior, thermal behavior, and energy-storage performance. Assisted with literature review, data interpretation, and technical documentation for battery and materials studies under the supervision of Dr. Momtazul Islam.",
+      "Conducted lithium-ion battery research under Dr. Momtazul Islam, including electrochemical-thermal modeling, degradation and material-property effects. Completed an undergraduate thesis on PCM-based thermal management of lithium-ion battery packs.",
 
     tags: [
       "Li-ion Battery",
@@ -2252,7 +2267,7 @@ export const experience = [
     id: "exp-3",
 
     role:
-      "Intern",
+      "Simulation Intern",
 
     organization:
       "Simulation Support BD — SSBD",
@@ -2293,7 +2308,7 @@ export const experience = [
     id: "exp-4",
 
     role:
-      "Embedded Systems Developer",
+      "Hardware and Firmware Lead",
 
     organization:
       "Solar Lighting & Security System — For The Light",
@@ -2337,7 +2352,7 @@ export const experience = [
     id: "exp-5",
 
     role:
-      "Intern",
+      "Technical Writing Intern",
 
     organization:
       "Mage Squad, YSSE",
