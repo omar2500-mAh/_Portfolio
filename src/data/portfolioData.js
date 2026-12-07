@@ -24,7 +24,7 @@ export const heroData = {
     "Electrical & Electronic Engineering\nIslamic University, Bangladesh",
 
  tagline:
-  "Lecturer in Electrical and Electronic Engineering at Hamdard University Bangladesh and former Intern at OMI Battery Limited (a subsidiary of OMI Inc., Texas, USA).",
+  "Former Intern at OMI Battery Limited (a subsidiary of OMI Inc., Texas, USA).",
   profileImage: imagePath("profile.jpg.jpg"),
 
  floatingSkills: [
