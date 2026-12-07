@@ -2481,7 +2481,7 @@ export const socialLinks = [
   {
     platform: "Google Scholar",
     icon: "scholar",
-    url: "",
+    url: "https://scholar.google.com/citations?user=5dH6c3sAAAAJ&hl=en",
   },
 
   {
