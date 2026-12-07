@@ -347,6 +347,7 @@ export const highlightSections = [
       ),
       imagePath("for-the-light/3D.png"),
       imagePath("for-the-light/Schematic_For-The-Light_.png"),
+      imagePath("for-the-light/testing.jpg"),
       
     ],
 
