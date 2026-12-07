@@ -2469,7 +2469,7 @@ export const socialLinks = [
   {
     platform: "GitHub",
     icon: "github",
-    url: "",
+    url: "https://github.com/omar2500-mAh",
   },
 
   {
