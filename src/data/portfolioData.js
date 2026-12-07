@@ -24,7 +24,7 @@ export const heroData = {
     "Electrical & Electronic Engineering\nIslamic University, Bangladesh",
 
  tagline:
-  "Former Intern at OMI Battery Limited (Subsidiary of OMI Inc., Texas, USA).",
+  "Former Intern at OMI Battery Limited (Subsidiary of OMI Inc., Texas, USA). Open to full-time opportunities in battery systems, BMS, EV energy storage, and power electronics.",
   profileImage: imagePath("profile.jpg.jpg"),
 
  floatingSkills: [
@@ -1376,13 +1376,24 @@ export const galleryItems = [
 /* ------------------------------------------------------------------ */
 export const awardsCertificates = [
   {
+    id: "aw-bif-top50-2026",
+    title: "Top 50 Innovator — Bangladesh Innovation Fair 2026",
+    organization: "Ministry of Science and Technology, Bangladesh",
+    date: "12–14 September 2026",
+    category: "Certificate",
+    description: "Recognized among the Top 50 Innovators for outstanding innovation, creativity, and potential for impact at the Bangladesh Innovation Fair 2026, held at Novotheatre, Dhaka.",
+    image: imagePath("BIF-2026.jpg"),
+    link: "",
+  },
+
+  {
     id: "aw-iwc-gold-2026",
     title: "Gold Medal — Innovation World Cup Bangladesh 2026",
     organization: "Dreams of Bangladesh (DoB), in collaboration with MIICA Malaysia and UNIKOM Indonesia",
     date: "29 November 2025",
     category: "Certificate",
     description: "Team For The Light earned the Gold Medal in the Technology Category at the Bangladesh National Round, placing among the Top 85 National Finalist Teams out of 407 participating teams and 1,500+ young innovators. Certificate of Acknowledgement: IWCBD-2026/ACK/008.",
-    image: imagePath("innovation-world-cup-2026-gold-medal.png"),
+    image: imagePath("IWC.jpg"),
     link: "",
   },
 
@@ -2185,8 +2196,8 @@ export const experience = [
     organization: "Department of Electrical and Electronic Engineering, Hamdard University Bangladesh",
     location: "Gazaria, Munshiganj, Bangladesh",
     period: "Nov 2026 — Present",
-    logo: "",
-    logoAlt: "Hamdard University Bangladesh",
+    logo: imagePath("logo.png"),
+    logoAlt: "Hamdard University Bangladesh logo",
     website: "https://www.hamdarduniversity.edu.bd/department/eee",
     websiteLabel: "Visit University",
     description: "Teach Electrical Power Transmission and Distribution, Energy Conversions I & II, Microprocessor and Embedded System, and Microprocessor and Embedded System Lab. Supervised a student thesis titled Smart Digital Permit to Work and Line Worker Safety System Using RFID and LoRa-Based Interlock.",
