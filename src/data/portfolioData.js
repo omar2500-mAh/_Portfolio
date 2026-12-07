@@ -24,7 +24,7 @@ export const heroData = {
     "Electrical & Electronic Engineering\nIslamic University, Bangladesh",
 
  tagline:
-  "Currently working as an Intern at OMI Battery Innovation Center and open to full-time \n opportunities in battery systems, BMS, EV energy storage, and power electronics.",
+  "Currently working as a Lecturer in Electrical and Electronic Engineering at Hamdard University Bangladesh, with prior battery engineering internship experience at OMI Battery Limited.",
   profileImage: imagePath("profile.jpg.jpg"),
 
  floatingSkills: [
@@ -2185,7 +2185,7 @@ export const experience = [
       "Intern",
 
     organization:
-      "OMI Battery Limited",
+      "OMI Battery Limited (Subsidiary of OMI Inc., Texas, USA)",
 
     location:
       "Bangladesh",
@@ -2208,7 +2208,7 @@ export const experience = [
       "Visit OMI Battery",
 
     description:
-      "Part-time battery engineering internship involving CC-CV cycling, capacity and cycle-life testing, rate-capability studies, OCV characterization, HPPC and DCIR measurements using Neware battery test systems. Analyzed cycling datasets in Python to track capacity fade, resistance growth and coulombic efficiency.",
+      "Part-time internship at OMI Battery Limited, a subsidiary of OMI Inc., Texas, USA. Conducted CC-CV cycling, capacity and cycle-life testing, rate-capability studies, coulombic-efficiency analysis, rest/OCV characterization, and HPPC with DCIR measurements on Li-ion and LFP cells using Neware battery test systems. Extracted OCV curves, internal-resistance trends, capacity-fade behavior and rate-performance data for cell-performance evaluation and physics-based model calibration. Analyzed cycling datasets in Python to track capacity fade, resistance growth and coulombic efficiency across cycles and C-rates.",
 
     tags: [
       "Battery Testing",
