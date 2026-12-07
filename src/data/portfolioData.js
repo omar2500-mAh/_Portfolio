@@ -178,12 +178,10 @@ export const highlightSections = [
         "Battery Pack.jpg"
       ),
       imagePath("c1.png"),
-      imagePath("pcm-battery-pack-materials.png"),
-      imagePath("pcm-battery-pack-cell-arrangement.png"),
+      imagePath("1.png"),
+      imagePath("2.png"),
       
     ],
-
-    imageFit: "contain",
 
     buttonText:
       "Explore Research",
