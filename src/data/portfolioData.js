@@ -24,7 +24,7 @@ export const heroData = {
     "Electrical & Electronic Engineering\nIslamic University, Bangladesh",
 
  tagline:
-  "Former Intern at OMI Battery Limited (a subsidiary of OMI Inc., Texas, USA).",
+  "Former Intern at OMI Battery Limited (Subsidiary of OMI Inc., Texas, USA).",
   profileImage: imagePath("profile.jpg.jpg"),
 
  floatingSkills: [
