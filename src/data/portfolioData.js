@@ -670,6 +670,76 @@ export const highlightSections = [
 
     links: [],
   },
+
+  {
+    id: "hl-7",
+
+    title: "FSM Voltage Protector",
+
+    subtitle: "Arduino-Based AC Overvoltage and Undervoltage Protection",
+
+    description: "Designed and simulated a finite state machine-based AC voltage protection system with Arduino Uno, relay fault latching and a Python monitoring dashboard.",
+
+    buttonText: "See Project",
+
+    buttonLink: "#research",
+
+    category: "Project",
+
+    status: "Completed",
+
+    detailTitle: "FSM-Based AC Voltage Protector with Live Python Monitoring",
+
+    summary: "Developed a simulated 220 V AC voltage protector that detects undervoltage and overvoltage, disconnects the load, and displays live RMS voltage and fault status through a Python dashboard.",
+
+    fullDescription: "The SimulIDE project combines Arduino Uno, voltage sensing, relay control, finite state machine logic and serial communication. The default protection limits are 180 V and 250 V. The dashboard displays live voltage, relay state and fault status, and supports threshold configuration and reset requests. This is a simulation-only educational project, not a mains-tested or safety-rated protection device.",
+
+    problem: "Abnormal supply voltage can damage connected loads, while automatic reconnection after a fault may be undesirable. Reliable sensing and explicit recovery logic are needed.",
+
+    objective: "Implement and simulate undervoltage and overvoltage detection, latched relay disconnection, manual or serial reset at safe voltage, and live monitoring.",
+
+    methodology: "Built the circuit in SimulIDE, calibrated RMS voltage sensing using simulated waveforms, implemented Arduino FSM logic, and connected the simulation to a Python dashboard via virtual serial ports.",
+
+    results: "Simulated normal operation near 220 V kept the relay ON; overvoltage near 270 V and undervoltage below 180 V disconnected the load. Faults remained latched until a reset at safe voltage. Current sensing remained inaccurate (approximately 0.12 A versus an expected 0.22 A), so it was retained for monitoring only.",
+
+    nextStep: "Improve current-sensing accuracy and validate the control and protection behaviour in a suitably isolated, professionally reviewed low-voltage test environment before any physical implementation.",
+
+    image: imagePath("fsm-voltage-protector/Dashboard%20Normal%20Condition.png"),
+
+    images: [
+      imagePath("fsm-voltage-protector/Dashboard%20Normal%20Condition.png"),
+      imagePath("fsm-voltage-protector/Block%20Diagram.png"),
+      imagePath("fsm-voltage-protector/Schematic%20Diagram.png"),
+      imagePath("fsm-voltage-protector/Schematic%20Diagram_%20Normal%20Operating.png"),
+      imagePath("fsm-voltage-protector/Normal%20Operating_Oscilloscope%20Data.png"),
+      imagePath("fsm-voltage-protector/From%20Dashboard_Over%20Voltage.png"),
+      imagePath("fsm-voltage-protector/From%20Dashboard_Under%20voltage%20Fault.png"),
+      imagePath("fsm-voltage-protector/Fault%20Condition_Relay%20Open.png"),
+      imagePath("fsm-voltage-protector/Fault%20Condition_Oscilloscope%20Data.png"),
+      imagePath("fsm-voltage-protector/Computer%20Communication.png"),
+      imagePath("fsm-voltage-protector/Block%20Diagram%20(original%20txt).png"),
+      imagePath("fsm-voltage-protector/Screenshot_1.png"),
+      imagePath("fsm-voltage-protector/Screenshot_2.png"),
+      imagePath("fsm-voltage-protector/Screenshot_3.png"),
+    ],
+
+    tags: ["Arduino Uno", "Finite State Machine", "Voltage Protection", "Python Dashboard"],
+
+    tools: ["Arduino Uno", "SimulIDE", "Python", "Serial Communication", "Oscilloscope"],
+
+    detailImage: imagePath("fsm-voltage-protector/Dashboard%20Normal%20Condition.png"),
+
+    detailTags: ["RMS Voltage", "Fault Latching", "Relay Control", "Live Monitoring"],
+
+    links: [
+      { label: "Block Diagram.txt", url: imagePath("fsm-voltage-protector/Block%20Diagram.txt") },
+      { label: "Fault Protection Code.hex", url: imagePath("fsm-voltage-protector/Fault%20Protection%20Code.hex") },
+      { label: "Simulation File.sim1", url: imagePath("fsm-voltage-protector/Simulation%20File.sim1") },
+      { label: "design_document.pdf", url: imagePath("fsm-voltage-protector/design_document.pdf") },
+      { label: "fsm_dashboard.py", url: imagePath("fsm-voltage-protector/fsm_dashboard.py") },
+      { label: "All original project files", url: "https://github.com/omar2500-mAh/Project-files/tree/main/FSM%20Voltage%20Protector" },
+    ],
+  },
 ];
 
 /* ------------------------------------------------------------------ */
