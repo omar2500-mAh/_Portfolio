@@ -2355,45 +2355,6 @@ export const publications = [
       "https://link.springer.com/content/pdf/10.1007/s43621-026-02920-8.pdf",
   },
 
-  {
-    id: "pub-2",
-
-    title:
-      "Optimal Approaches for Total Harmonic Distortion Reduction in Multilevel Inverter Output Currents",
-
-    authors: "",
-
-    venue: "Manuscript Under Review",
-
-    paperType: "Research Article",
-
-    status: "Under Review",
-
-    publishedDate: "Under Review",
-
-    year: "",
-
-    citation: "",
-
-    abstract:
-      "This paper investigates methods for reducing Total Harmonic Distortion in a seven-level Cascaded H-Bridge inverter. It combines Artificial Neural Network modeling with the Whale Optimization Algorithm to improve switching angles. It also studies interference elimination, phase matching, high-pass filtering, and low-pass filtering. The simulated low-pass-filter case reports THD of approximately 2.06%.",
-
-    keywords: [
-      "Multilevel Inverter",
-      "Total Harmonic Distortion",
-      "Cascaded H-Bridge",
-      "Artificial Neural Network",
-      "Whale Optimization Algorithm",
-      "Interference Elimination",
-      "MATLAB",
-      "Simulink",
-    ],
-
-    link: "",
-
-    downloadUrl:
-      `${import.meta.env.BASE_URL}assets/papers/optimal-approaches-thd-reduction.pdf`,
-  },
 ];
 /* ------------------------------------------------------------------ */
 /*  10. CONTACT                                                       */
