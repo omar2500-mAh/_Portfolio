@@ -36,6 +36,7 @@ function HighlightSlider({
   item,
   onOpenDetails,
 }) {
+  const containImage = item.imageFit === "contain";
   const images = item.images?.length
     ? item.images
     : item.image
@@ -83,7 +84,7 @@ function HighlightSlider({
             }
             initial={{
               opacity: 0,
-              scale: 1.03,
+              scale: containImage ? 1 : 1.03,
             }}
             animate={{
               opacity: 1,
@@ -91,13 +92,13 @@ function HighlightSlider({
             }}
             exit={{
               opacity: 0,
-              scale: 0.98,
+              scale: containImage ? 1 : 0.98,
             }}
             transition={{
               duration: 0.5,
               ease: "easeInOut",
             }}
-            className="absolute inset-0"
+            className={containImage ? "absolute inset-x-0 top-0 bottom-12 bg-navy-950" : "absolute inset-0"}
           >
             <SmartImage
               src={
@@ -105,13 +106,16 @@ function HighlightSlider({
               }
               alt={item.title}
               className="h-full w-full"
-              imgClassName="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
+              fit={containImage ? "contain" : "cover"}
+              imgClassName={containImage ? "h-full w-full" : "h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"}
               placeholderLabel="Add focus-area image"
             />
           </motion.div>
         </AnimatePresence>
 
-        <div className="absolute inset-0 bg-gradient-to-t from-navy-950/60 to-transparent" />
+        {!containImage && (
+          <div className="absolute inset-0 bg-gradient-to-t from-navy-950/60 to-transparent" />
+        )}
       </button>
 
       {images.length > 1 && (
@@ -579,6 +583,7 @@ function ProjectDetail({
           project.title
         }
         className="aspect-[16/9] w-full rounded-t-3xl"
+        fit={project.imageFit === "contain" ? "contain" : "cover"}
         placeholderLabel="Project image"
       />
 

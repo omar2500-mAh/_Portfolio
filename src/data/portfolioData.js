@@ -704,30 +704,27 @@ export const highlightSections = [
 
     nextStep: "Improve current-sensing accuracy and validate the control and protection behaviour in a suitably isolated, professionally reviewed low-voltage test environment before any physical implementation.",
 
-    image: imagePath("fsm-voltage-protector/Dashboard%20Normal%20Condition.png"),
+    image: imagePath("fsm-voltage-protector/Block%20Diagram.png"),
 
     images: [
-      imagePath("fsm-voltage-protector/Dashboard%20Normal%20Condition.png"),
       imagePath("fsm-voltage-protector/Block%20Diagram.png"),
       imagePath("fsm-voltage-protector/Schematic%20Diagram.png"),
       imagePath("fsm-voltage-protector/Schematic%20Diagram_%20Normal%20Operating.png"),
       imagePath("fsm-voltage-protector/Normal%20Operating_Oscilloscope%20Data.png"),
+      imagePath("fsm-voltage-protector/Computer%20Communication.png"),
       imagePath("fsm-voltage-protector/From%20Dashboard_Over%20Voltage.png"),
       imagePath("fsm-voltage-protector/From%20Dashboard_Under%20voltage%20Fault.png"),
       imagePath("fsm-voltage-protector/Fault%20Condition_Relay%20Open.png"),
       imagePath("fsm-voltage-protector/Fault%20Condition_Oscilloscope%20Data.png"),
-      imagePath("fsm-voltage-protector/Computer%20Communication.png"),
-      imagePath("fsm-voltage-protector/Block%20Diagram%20(original%20txt).png"),
-      imagePath("fsm-voltage-protector/Screenshot_1.png"),
-      imagePath("fsm-voltage-protector/Screenshot_2.png"),
-      imagePath("fsm-voltage-protector/Screenshot_3.png"),
     ],
+
+    imageFit: "contain",
 
     tags: ["Arduino Uno", "Finite State Machine", "Voltage Protection", "Python Dashboard"],
 
     tools: ["Arduino Uno", "SimulIDE", "Python", "Serial Communication", "Oscilloscope"],
 
-    detailImage: imagePath("fsm-voltage-protector/Dashboard%20Normal%20Condition.png"),
+    detailImage: imagePath("fsm-voltage-protector/Block%20Diagram.png"),
 
     detailTags: ["RMS Voltage", "Fault Latching", "Relay Control", "Live Monitoring"],
 

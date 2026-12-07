@@ -11,6 +11,7 @@ export default function SmartImage({
   alt = "",
   className = "",
   imgClassName = "",
+  fit = "cover",
   placeholderLabel,
 }) {
   const [status, setStatus] = useState("loading"); // loading | loaded | error
@@ -51,7 +52,7 @@ export default function SmartImage({
           decoding="async"
           onLoad={() => setStatus("loaded")}
           onError={() => setStatus("error")}
-          className={`h-full w-full object-cover transition-all duration-700 ${
+          className={`h-full w-full ${fit === "contain" ? "object-contain" : "object-cover"} transition-all duration-700 ${
             status === "loaded" ? "opacity-100 scale-100" : "opacity-0 scale-105"
           } ${imgClassName}`}
         />
