@@ -24,7 +24,7 @@ export const heroData = {
     "Electrical & Electronic Engineering\nIslamic University, Bangladesh",
 
  tagline:
-  "Former Intern at OMI Battery Limited (Subsidiary of OMI Inc., Texas, USA). Open to full-time opportunities in battery systems, BMS, EV energy storage, and power electronics.",
+  "Former Intern at OMI Battery Limited (Subsidiary of OMI Inc., Texas, USA).\nOpen to full-time opportunities in battery systems, BMS, EV energy storage, and power electronics.",
   profileImage: imagePath("profile.jpg.jpg"),
 
  floatingSkills: [
