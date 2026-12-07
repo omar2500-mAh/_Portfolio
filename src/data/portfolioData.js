@@ -1381,7 +1381,7 @@ export const awardsCertificates = [
     category: "Certificate",
     description: "Recognized among the Top 50 Innovators for outstanding innovation, creativity, and potential for impact at the Bangladesh Innovation Fair 2026, held at Novotheatre, Dhaka.",
     image: imagePath("BIF-2026.jpg"),
-    link: "",
+    link: "https://www.innovationfairbd.org/",
   },
 
   {
@@ -1392,7 +1392,7 @@ export const awardsCertificates = [
     category: "Certificate",
     description: "Team For The Light earned the Gold Medal in the Technology Category at the Bangladesh National Round, placing among the Top 85 National Finalist Teams out of 407 participating teams and 1,500+ young innovators. Certificate of Acknowledgement: IWCBD-2026/ACK/008.",
     image: imagePath("IWC.jpg"),
-    link: "",
+    link: "https://www.iwcbd.net/",
   },
 
   {
