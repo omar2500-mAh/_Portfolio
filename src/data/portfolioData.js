@@ -1,6 +1,6 @@
 /**
  * ============================================================================
- *  portfolioData.js — THE SINGLE SOURCE OF TRUTH FOR YOUR WHOLE WEBSITE
+ *  portfolioData.js - THE SINGLE SOURCE OF TRUTH FOR YOUR WHOLE WEBSITE
  * ============================================================================
  *
  * Edit ANY content on your site by changing this one file.
@@ -330,7 +330,7 @@ export const highlightSections = [
     id: "hl-3",
 
     title:
-      "For The Light — Solar Guardian Lantern",
+      "For The Light - Solar Guardian Lantern",
 
     subtitle:
       "Solar Lighting and Emergency Safety System",
@@ -370,7 +370,7 @@ export const highlightSections = [
     status: "Prototype",
 
     detailTitle:
-      "For The Light — Solar Guardian Lantern",
+      "For The Light - Solar Guardian Lantern",
 
     summary:
       "Developing a portable solar lantern that combines clean lighting with emergency communication and safety features.",
@@ -761,7 +761,7 @@ export const galleryItems = [
     id: "g-1",
 
     title:
-      "1st IUSC National Science Olympiad — Runner-Up",
+      "1st IUSC National Science Olympiad - Runner-Up",
 
     description:
       "Received the runner-up distinction at the 1st IUSC National Science Olympiad, marking a significant achievement in a competitive scientific event.",
@@ -779,7 +779,7 @@ export const galleryItems = [
     id: "g-2",
 
     title:
-      "GP Accelerator Bootcamp — Rapid Ideation Session",
+      "GP Accelerator Bootcamp - Rapid Ideation Session",
 
     description:
       "Collaborated in a time-constrained group exercise to generate a business concept, organize the core value proposition, and prepare it for immediate presentation.",
@@ -797,7 +797,7 @@ export const galleryItems = [
     id: "g-3",
 
     title:
-      "Renewable Energy Fest — Delegate and Panel Participant",
+      "Renewable Energy Fest - Delegate and Panel Participant",
 
     description:
       "Represented the program as a delegate and participated in an invited panel discussion on renewable-energy innovation, sustainability, and emerging opportunities.",
@@ -815,7 +815,7 @@ export const galleryItems = [
     id: "g-4",
 
     title:
-      "Digital Innovation Challenge 2024 — Idea Presentation",
+      "Digital Innovation Challenge 2024 - Idea Presentation",
 
     description:
       "Presented an innovation concept to the judging panel, communicating the problem statement, proposed solution, implementation approach, and expected impact.",
@@ -833,7 +833,7 @@ export const galleryItems = [
     id: "g-5",
 
     title:
-      "Energy Innovation Challenge 2024 — Renewable-Energy Pitch",
+      "Energy Innovation Challenge 2024 - Renewable-Energy Pitch",
 
     description:
       "Presented a renewable-energy concept at the Energy Innovation Challenge organized by PRAAN, highlighting its technical approach, practical relevance, and sustainability potential.",
@@ -851,7 +851,7 @@ export const galleryItems = [
     id: "g-6",
 
     title:
-      "Islamic University Science Fest 2024 — Project Showcase",
+      "Islamic University Science Fest 2024 - Project Showcase",
 
     description:
       "Showcased an engineering project to visitors and explained its design, operating principle, technical features, and potential real-world applications.",
@@ -869,7 +869,7 @@ export const galleryItems = [
     id: "g-7",
 
     title:
-      "GP Accelerator Bootcamp — Three-Minute Business Pitch",
+      "GP Accelerator Bootcamp - Three-Minute Business Pitch",
 
     description:
       "Delivered a three-minute pitch on a business idea developed under strict time constraints, demonstrating rapid ideation, structured communication, and confident delivery.",
@@ -887,7 +887,7 @@ export const galleryItems = [
     id: "g-8",
 
     title:
-      "GP Accelerator Bootcamp — Rooftop Solar Prototype Pitch",
+      "GP Accelerator Bootcamp - Rooftop Solar Prototype Pitch",
 
     description:
       "Presented a rooftop solar-energy prototype designed for efficient power generation, intelligent energy monitoring, and coordinated load management to support sustainable electricity use.",
@@ -905,7 +905,7 @@ export const galleryItems = [
     id: "g-9",
 
     title:
-      "Digital Innovation Challenge 2024 — SolPe Final Pitch",
+      "Digital Innovation Challenge 2024 - SolPe Final Pitch",
 
     description:
       "Delivered the final-stage presentation of SolPe, outlining the concept, its intended users, and the practical value of the proposed innovation to the judging panel.",
@@ -923,7 +923,7 @@ export const galleryItems = [
     id: "g-9a",
 
     title:
-      "Digital Innovation Challenge 2024 — Champion Award",
+      "Digital Innovation Challenge 2024 - Champion Award",
 
     description:
       "Received the championship recognition for SolPe at the Digital Innovation Challenge 2024, celebrating the strength of the idea and the team's overall performance.",
@@ -941,7 +941,7 @@ export const galleryItems = [
     id: "g-9b",
 
     title:
-      "Digital Innovation Challenge 2024 — Award Ceremony",
+      "Digital Innovation Challenge 2024 - Award Ceremony",
 
     description:
       "Joined the formal award ceremony with fellow innovators and recognized teams following the conclusion of the Digital Innovation Challenge 2024.",
@@ -959,7 +959,7 @@ export const galleryItems = [
     id: "g-10",
 
     title:
-      "Digital Innovation Challenge 2024 — Team Ideation Session",
+      "Digital Innovation Challenge 2024 - Team Ideation Session",
 
     description:
       "Contributed to a collaborative discussion to evaluate alternative solutions, refine the team's concept, assign responsibilities, and prepare the final pitch.",
@@ -977,7 +977,7 @@ export const galleryItems = [
     id: "g-11",
 
     title:
-      "Energy Innovation Challenge 2024 — Participant Gathering",
+      "Energy Innovation Challenge 2024 - Participant Gathering",
 
     description:
       "Joined the participant photo session at the Energy Innovation Challenge organized by PRAAN, bringing together young innovators working on energy-transition solutions.",
@@ -995,7 +995,7 @@ export const galleryItems = [
     id: "g-12",
 
     title:
-      "Energy Innovation Challenge 2024 — Innovation Campaign",
+      "Energy Innovation Challenge 2024 - Innovation Campaign",
 
     description:
       "A campaign moment from the Energy Innovation Challenge 2024, a platform created to encourage young innovators to develop practical and sustainable solutions for the energy transition.",
@@ -1013,7 +1013,7 @@ export const galleryItems = [
     id: "g-13",
 
     title:
-      "Green Innovation Fest 2025 — National Finalist",
+      "Green Innovation Fest 2025 - National Finalist",
 
     description:
       "For The Light was selected among the top 20 youth-led SMEs at the Green Innovation Fest 2025, providing an opportunity to present sustainable energy solutions to investors, policymakers, and industry leaders.",
@@ -1031,7 +1031,7 @@ export const galleryItems = [
     id: "g-14",
 
     title:
-      "Invited Youth Training — Program Completion and Group Recognition",
+      "Invited Youth Training - Program Completion and Group Recognition",
 
     description:
       "Concluded the youth training on Climate Action, Sustainability, and Green Entrepreneurship with a group recognition session at the Civil Surgeon's Office, Patuakhali.",
@@ -1049,7 +1049,7 @@ export const galleryItems = [
     id: "g-15",
 
     title:
-      "Invited Youth Training — Participatory Group Exercise",
+      "Invited Youth Training - Participatory Group Exercise",
 
     description:
       "Facilitated a collaborative activity that encouraged participants to identify local climate challenges, exchange perspectives, and develop practical sustainability-oriented responses.",
@@ -1067,7 +1067,7 @@ export const galleryItems = [
     id: "g-16",
 
     title:
-      "Invited Youth Training — Interactive Demonstration",
+      "Invited Youth Training - Interactive Demonstration",
 
     description:
       "Engaged participants through an interactive demonstration and discussion designed to connect climate awareness with practical green-entrepreneurship ideas.",
@@ -1085,7 +1085,7 @@ export const galleryItems = [
     id: "g-17",
 
     title:
-      "Invited Youth Training — Certificate Presentation",
+      "Invited Youth Training - Certificate Presentation",
 
     description:
       "The certificate presentation marked the formal completion of the invited training program and recognized the collaborative contribution of the organizers and participants.",
@@ -1103,7 +1103,7 @@ export const galleryItems = [
     id: "g-18",
 
     title:
-      "Invited Talk — Climate Action and Green Entrepreneurship",
+      "Invited Talk - Climate Action and Green Entrepreneurship",
 
     description:
       "Conducted a youth-focused session on Climate Action, Sustainability, and Green Entrepreneurship at the Civil Surgeon's Office in Patuakhali.",
@@ -1121,7 +1121,7 @@ export const galleryItems = [
     id: "g-19a",
 
     title:
-      "TICI Industrial Training — Field Visit and Safety Exposure",
+      "TICI Industrial Training - Field Visit and Safety Exposure",
 
     description:
       "Participated in a supervised field visit to Ghorasal Polash Urea Fertilizer Public Limited Company, gaining direct exposure to industrial safety practices and large-scale plant environments.",
@@ -1139,7 +1139,7 @@ export const galleryItems = [
     id: "g-19b",
 
     title:
-      "TICI Industrial Training — Process Unit Observation",
+      "TICI Industrial Training - Process Unit Observation",
 
     description:
       "Observed major process units across the fertilizer facility, including ammonia and urea sections, to understand process integration, equipment scale, and real-world industrial operations.",
@@ -1157,7 +1157,7 @@ export const galleryItems = [
     id: "g-20",
 
     title:
-      "The Restoration Factory Bangladesh 2025 — Grand Closing Ceremony",
+      "The Restoration Factory Bangladesh 2025 - Grand Closing Ceremony",
 
     description:
       "Participated in the Grand Closing Ceremony implemented by iDE Bangladesh in partnership with UNEP and Bridge for Billions, alongside innovators advancing Bangladesh's green entrepreneurship ecosystem.",
@@ -1175,7 +1175,7 @@ export const galleryItems = [
     id: "g-21",
 
     title:
-      "The Restoration Factory Bangladesh 2025 — For The Light Pitch",
+      "The Restoration Factory Bangladesh 2025 - For The Light Pitch",
 
     description:
       "Presented For The Light, a solar-powered initiative designed to improve energy access and safety in climate-vulnerable communities, before an expert jury and ecosystem stakeholders.",
@@ -1193,7 +1193,7 @@ export const galleryItems = [
     id: "g-22",
 
     title:
-      "The Restoration Factory Bangladesh 2025 — Market Opportunity",
+      "The Restoration Factory Bangladesh 2025 - Market Opportunity",
 
     description:
       "Explained the target market, potential demand, and scalability pathway for For The Light, connecting the proposed solution with a measurable social and commercial opportunity.",
@@ -1211,7 +1211,7 @@ export const galleryItems = [
     id: "g-23",
 
     title:
-      "The Restoration Factory Bangladesh 2025 — Climate Impact Case",
+      "The Restoration Factory Bangladesh 2025 - Climate Impact Case",
 
     description:
       "Presented the climate and safety challenges affecting vulnerable communities and demonstrated how the project could deliver practical, inclusive, and resilient energy solutions.",
@@ -1229,7 +1229,7 @@ export const galleryItems = [
     id: "g-24",
 
     title:
-      "The Restoration Factory Bangladesh 2025 — Jury Evaluation",
+      "The Restoration Factory Bangladesh 2025 - Jury Evaluation",
 
     description:
       "Engaged with the expert jury during the evaluation session, receiving constructive feedback on technical feasibility, impact potential, business development, and future scalability.",
@@ -1247,14 +1247,14 @@ export const galleryItems = [
     id: "g-25",
 
     title:
-      "Global SDG Youth Summit 2025 — Innovation Booth Engagement",
+      "Global SDG Youth Summit 2025 - Innovation Booth Engagement",
 
     description:
       "Presented the sustainable technology concept to visitors, professionals, and potential collaborators, while gathering valuable feedback on its usability, relevance, and potential for scalable impact.",
 
     category: "Event",
 
-    date: "24–25 September 2025",
+    date: "24-25 September 2025",
 
     image: imagePath("25.jpg"),
 
@@ -1265,14 +1265,14 @@ export const galleryItems = [
     id: "g-26",
 
     title:
-      "Global SDG Youth Summit 2025 — Technology Prototype Showcase",
+      "Global SDG Youth Summit 2025 - Technology Prototype Showcase",
 
     description:
       "As Chief Technology Officer of the project, showcased the developed prototype and discussed how youth-led clean-energy innovation can support communities and contribute to the UN Sustainable Development Goals.",
 
     category: "Project",
 
-    date: "24–25 September 2025",
+    date: "24-25 September 2025",
 
     image: imagePath("26.jpg"),
 
@@ -1283,7 +1283,7 @@ export const galleryItems = [
     id: "g-27",
 
     title:
-      "KolpoKoushol 2023 — Arduino Prototyping at IUB FabLab",
+      "KolpoKoushol 2023 - Arduino Prototyping at IUB FabLab",
 
     description:
       "Worked with an interdisciplinary team to develop an experimental Arduino-based musical instrument, combining embedded C programming, electronics, and creative sound design.",
@@ -1301,7 +1301,7 @@ export const galleryItems = [
     id: "g-28",
 
     title:
-      "KolpoKoushol 2023 — AI Music Concert Showcase",
+      "KolpoKoushol 2023 - AI Music Concert Showcase",
 
     description:
       "Contributed to the program's AI music initiative through model development and backend integration, supporting creative work later featured in Bangladesh's first AI Music Concert.",
@@ -1319,7 +1319,7 @@ export const galleryItems = [
     id: "g-29",
 
     title:
-      "KolpoKoushol 2023 — Interdisciplinary Collaboration",
+      "KolpoKoushol 2023 - Interdisciplinary Collaboration",
 
     description:
       "Collaborated with participants from diverse academic and professional backgrounds during the four-day Imagination Engineering program, exchanging ideas across technology, design, and community innovation.",
@@ -1337,7 +1337,7 @@ export const galleryItems = [
     id: "g-30",
 
     title:
-      "KolpoKoushol 2023 — Mentor-Led Technical Discussion",
+      "KolpoKoushol 2023 - Mentor-Led Technical Discussion",
 
     description:
       "Engaged in mentor-guided technical discussion to refine interdisciplinary concepts involving AI, blockchain-based crowdfunding, embedded systems, and community-centered problem-solving.",
@@ -1355,7 +1355,7 @@ export const galleryItems = [
     id: "g-31",
 
     title:
-      "KolpoKoushol 2023 — Participant Team",
+      "KolpoKoushol 2023 - Participant Team",
 
     description:
       "Completed the selective Imagination Engineering workshop with the participant team, concluding an intensive experience in creative collaboration, rapid learning, and applied technology development.",
@@ -1375,9 +1375,9 @@ export const galleryItems = [
 export const awardsCertificates = [
   {
     id: "aw-bif-top50-2026",
-    title: "Top 50 Innovator — Bangladesh Innovation Fair 2026",
+    title: "Top 50 Innovator - Bangladesh Innovation Fair 2026",
     organization: "Ministry of Science and Technology, Bangladesh",
-    date: "12–14 September 2026",
+    date: "12-14 September 2026",
     category: "Certificate",
     description: "Recognized among the Top 50 Innovators for outstanding innovation, creativity, and potential for impact at the Bangladesh Innovation Fair 2026, held at Novotheatre, Dhaka.",
     image: imagePath("BIF-2026.jpg"),
@@ -1386,7 +1386,7 @@ export const awardsCertificates = [
 
   {
     id: "aw-iwc-gold-2026",
-    title: "Gold Medal — Innovation World Cup Bangladesh 2026",
+    title: "Gold Medal - Innovation World Cup Bangladesh 2026",
     organization: "Dreams of Bangladesh (DoB), in collaboration with MIICA Malaysia and UNIKOM Indonesia",
     date: "29 November 2025",
     category: "Certificate",
@@ -1888,7 +1888,7 @@ export const education = [
     "Kushtia, Bangladesh",
 
   period:
-    "Mar 2022 — Aug 2026",
+    "Mar 2022 - Aug 2026",
 
   logo:
     imagePath(
@@ -2138,7 +2138,7 @@ export const education = [
     id: "edu-2",
 
     degree:
-      "Higher Secondary Certificate — Science",
+      "Higher Secondary Certificate - Science",
 
     institution:
       "Government Brojomohun College, Barishal",
@@ -2193,7 +2193,7 @@ export const experience = [
     role: "Lecturer",
     organization: "Department of Electrical and Electronic Engineering, Hamdard University Bangladesh",
     location: "Gazaria, Munshiganj, Bangladesh",
-    period: "Nov 2026 — Present",
+    period: "Nov 2026 - Present",
     logo: imagePath("logo.png"),
     logoAlt: "Hamdard University Bangladesh logo",
     website: "https://www.hamdarduniversity.edu.bd/department/eee",
@@ -2215,7 +2215,7 @@ export const experience = [
       "Bangladesh",
 
     period:
-      "Apr 2026 — Jun 2026",
+      "Apr 2026 - Jun 2026",
 
     logo:
       imagePath(
@@ -2256,7 +2256,7 @@ export const experience = [
       "Kushtia, Bangladesh",
 
     period:
-      "Jan 2023 — Jun 2026",
+      "Jan 2023 - Jun 2026",
 
     /*
      * Use the university logo because
@@ -2295,13 +2295,13 @@ export const experience = [
       "Simulation Intern",
 
     organization:
-      "Simulation Support BD — SSBD",
+      "Simulation Support BD - SSBD",
 
     location:
       "Bangladesh",
 
     period:
-      "Feb 2026 — Present",
+      "Feb 2026 - Present",
 
     logo:
       imagePath(
@@ -2336,13 +2336,13 @@ export const experience = [
       "Hardware and Firmware Lead",
 
     organization:
-      "Solar Lighting & Security System — For The Light",
+      "Solar Lighting & Security System - For The Light",
 
     location:
       "Bangladesh",
 
     period:
-      "Feb 2024 — Jan 2026",
+      "Feb 2024 - Jan 2026",
 
     logo:
       imagePath(
@@ -2386,7 +2386,7 @@ export const experience = [
       "Bangladesh",
 
     period:
-      "May 2024 — Aug 2024",
+      "May 2024 - Aug 2024",
 
     logo:
       imagePath(

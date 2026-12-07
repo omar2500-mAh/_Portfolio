@@ -52,7 +52,7 @@ function useGalleryColumnCount() {
  *
  * Example:
  *
- * "KolpoKoushol 2023 — Arduino Prototyping"
+ * "KolpoKoushol 2023 - Arduino Prototyping"
  * becomes:
  * "kolpokoushol 2023"
  *
@@ -65,7 +65,7 @@ function getGalleryGroupKey(item) {
 
   const title = item.title || "";
 
-  const separators = ["—", "–", " - "];
+  const separators = ["\u2014", "\u2013", " - "];
 
   for (const separator of separators) {
     if (title.includes(separator)) {
