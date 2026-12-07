@@ -299,7 +299,7 @@ export default function Hero() {
           src={backgroundImage}
           alt=""
           aria-hidden="true"
-          className="h-full w-full object-cover object-center opacity-45"
+          className="h-full w-full object-cover object-center opacity-60"
         />
 
         <div className="absolute inset-0 bg-gradient-to-r from-black/90 via-black/72 to-black/45" />
